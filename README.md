@@ -1,4 +1,4 @@
-# Unstructured PDF Data Extraction Pipeline
+# Campus Facility PDF Data Extraction Pipeline
 
 ## Overview
 This repository contains the backend data extraction engine built for a broader campus facility architecture project. The core problem this script solves is the ingestion of highly unstructured, inconsistently formatted PDF records (such as room schedules and inventory lists) provided by different administrative departments. 
